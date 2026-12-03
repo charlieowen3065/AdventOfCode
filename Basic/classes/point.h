@@ -6,16 +6,19 @@ class Point
 public:
     Point(double x,
           double y = 0.0,
-          double z = 0.0)
+          double z = 0.0,
+          int index = 0)
         :
         _x(x),
         _y(y),
-        _z(z)
+        _z(z),
+        _index(index)
     {}
 
     double x() { return _x; }
     double y() { return _y; }
     double z() { return _z; }
+    int index() { return _index; }
 
 
     bool operator==(Point& other) const
@@ -89,5 +92,6 @@ protected:
     double _x;
     double _y;
     double _z;
+    int _index;
 
 };
